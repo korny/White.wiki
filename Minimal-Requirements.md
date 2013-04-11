@@ -8,6 +8,7 @@
 
 - hochladen
 - löschen
+- umordnen
 - ändern/neu hochladen
 
 ## Beschriftung
@@ -20,4 +21,4 @@
 ## Navigation
 
 - Galerien mit mehreren Bildern
-- zweistufige Hierarchie
+- zweistufige Hierarchie: "Section" / "Page"

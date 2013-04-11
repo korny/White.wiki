@@ -1,3 +1,9 @@
+## Navigation
+
+- Die Homepage besteht aus Galerien mit Bildern und einzelnen Textseiten.
+- Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page
+- Eine Seitenleiste listet alle Pages, gruppiert nach Section.
+
 ## Seiten
 
 - Titel
@@ -7,18 +13,13 @@
 ## Bilder
 
 - hochladen
-- löschen
 - umordnen
-- ändern/neu hochladen
+- ändern (neu hochladen)
+- löschen
 
-## Beschriftung
+## Beschriftung/Maße
 
 - Titel
 - Maße (sind eigentlich auch immer die Maße des fotografierten Objekts)
 - Material
 - (alles optional)
-
-## Navigation
-
-- Galerien mit mehreren Bildern
-- zweistufige Hierarchie: "Section" / "Page"

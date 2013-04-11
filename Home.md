@@ -1,1 +1,3 @@
-Welcome to the White wiki!
+# Welcome
+
+[Minimal Requirements](/wiki/minimal-requirements)

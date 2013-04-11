@@ -1,3 +1,3 @@
 # Welcome
 
-[Minimal Requirements](/wiki/minimal-requirements)
+[Minimal Requirements](/wiki/Minimal-Requirements)

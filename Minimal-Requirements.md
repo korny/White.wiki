@@ -23,3 +23,8 @@
 - Maße (sind eigentlich auch immer die Maße des fotografierten Objekts)
 - Material
 - (alles optional)
+
+## System
+
+- Login via Passwort
+- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?)

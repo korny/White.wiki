@@ -1,28 +1,36 @@
-## Navigation
+## Navigation ✓
 
-- Die Homepage besteht aus Galerien mit Bildern und einzelnen Textseiten.
-- Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page
-- Eine Seitenleiste listet alle Pages, gruppiert nach Section.
+- Die Homepage besteht aus Galerien mit Bildern und einzelnen Textseiten. ✓
+- Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page ✓
+- Eine Seitenleiste listet alle Pages, gruppiert nach Section. ✓
 
 ## Seiten
 
-- Titel
-- enthält Bilder
-- optional Text (für CV), einfaches Markup
+- Titel ✓
+- enthält Bilder ✓
+- optional Text (für CV), einfaches Markup ✓
 
 ## Bilder
 
-- hochladen
+- hochladen ✓
 - umordnen
-- ändern (neu hochladen)
 - löschen
+- ändern (neu hochladen)?
+- verschieben?
 
 ## Beschriftung/Maße
 
-- Titel
+- Titel ✓
+- Untertitel (Material) ✓
 - Maße (sind eigentlich auch immer die Maße des fotografierten Objekts)
-- Material
-- (alles optional)
+- alles optional
+
+## Anzeige
+
+- Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren.
+- Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein.
+- Bei Klick auf das Bild soll eine große Ansicht davon erscheinen.
+- Links für Vor, Zurück und Schließen
 
 ## System
 

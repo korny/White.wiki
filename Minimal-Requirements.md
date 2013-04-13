@@ -13,7 +13,7 @@
 ## Bilder
 
 - hochladen ✓
-- umordnen
+- umordnen ✓
 - löschen
 - ändern (neu hochladen)?
 - verschieben?
@@ -22,13 +22,13 @@
 
 - Titel ✓
 - Untertitel (Material) ✓
-- Maße (sind eigentlich auch immer die Maße des fotografierten Objekts)
-- alles optional
+- Maße (sind eigentlich auch immer die Maße des fotografierten Objekts) ✓
+- alles optional ✓
 
 ## Anzeige
 
-- Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren.
-- Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein.
+- Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren. ✓
+- Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein. ✓
 - Bei Klick auf das Bild soll eine große Ansicht davon erscheinen.
 - Links für Vor, Zurück und Schließen
 

@@ -1,3 +1,8 @@
+## System
+
+- Login via Passwort
+- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?)
+
 ## Navigation ✓
 
 - Die Homepage besteht aus Galerien mit Bildern und einzelnen Textseiten. ✓
@@ -15,7 +20,7 @@
 - hochladen ✓
 - umordnen ✓
 - löschen
-- ändern (neu hochladen)?
+- ändern (neu hochladen), vielleicht durch ziehen auf ein geöffnetes Bild?
 - verschieben?
 
 ## Beschriftung/Maße
@@ -29,10 +34,9 @@
 
 - Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren. ✓
 - Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein. ✓
-- Bei Klick auf das Bild soll eine große Ansicht davon erscheinen.
-- Links für Vor, Zurück und Schließen
 
-## System
+## Einzelansicht
 
-- Login via Passwort
-- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?)
+- Bei Klick auf das Bild soll eine große Ansicht davon erscheinen. ✓
+- Der Titel des Bildes, die Maße und das verwendete Material sollten angezeigt werden. ✓
+- <del>Links für Vor, Zurück und Schließen</del>

@@ -9,11 +9,29 @@
 - Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page ✓
 - Eine Seitenleiste listet alle Pages, gruppiert nach Section. ✓
 
-## Seiten
+# Sections
 
-- Titel ✓
+- Name (optional) ✓
+- Pfadname ✓
+- hinzufügen
+- verschieben
+- Name ändern
+- Pfadname ändern (auch wenn der Name fehlt)
+- löschen (wenn leer)
+
+## Pages
+
+- Titel (meist: Jahr) ✓
+- Pfadname ✓
 - enthält Bilder ✓
 - optional Text (für CV), einfaches Markup ✓
+- setzt einen Zoomfaktor für die Bilder
+- hinzufügen
+- verschieben (auch zwischen Sections?)
+- Titel ändern
+- Pfadname ändern
+- Zoomfaktor ändern
+- löschen
 
 ## Bilder
 
@@ -29,6 +47,9 @@
 - Untertitel (Material) ✓
 - Maße (sind eigentlich auch immer die Maße des fotografierten Objekts) ✓
 - alles optional ✓
+- Titel ändern
+- Maße ändern
+- Material ändern
 
 ## Anzeige
 

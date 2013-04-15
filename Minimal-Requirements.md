@@ -21,7 +21,7 @@
 - umordnen ✓
 - löschen
 - ändern (neu hochladen), vielleicht durch ziehen auf ein geöffnetes Bild?
-- verschieben?
+- (verschieben? => später)
 
 ## Beschriftung/Maße
 

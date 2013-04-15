@@ -1,6 +1,6 @@
 # Wanted Features
 
-- Every picture should have its own page/URL (for links, SEO)
+- SEO
 - bilingual (English/German)
 - responsive design
 

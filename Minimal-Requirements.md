@@ -9,7 +9,7 @@
 - Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page ✓
 - Eine Seitenleiste listet alle Pages, gruppiert nach Section. ✓
 
-# Sections
+## Sections
 
 - Name (optional) ✓
 - Pfadname ✓
@@ -35,23 +35,20 @@
 
 ## Bilder
 
-- hochladen ✓
-- umordnen ✓
-- löschen
-- ändern (neu hochladen), vielleicht durch ziehen auf ein geöffnetes Bild?
-- (verschieben? => später)
-
-## Beschriftung/Maße
-
 - Titel ✓
 - Untertitel (Material) ✓
 - Maße (sind eigentlich auch immer die Maße des fotografierten Objekts) ✓
 - alles optional ✓
+- hochladen ✓
+- umordnen ✓
 - Titel ändern
 - Maße ändern
 - Material ändern
+- löschen
+- ändern (neu hochladen), vielleicht durch ziehen auf ein geöffnetes Bild?
+- (verschieben zwischen Pages? => später)
 
-## Anzeige
+## Übersicht
 
 - Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren. ✓
 - Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein. ✓
@@ -61,3 +58,4 @@
 - Bei Klick auf das Bild soll eine große Ansicht davon erscheinen. ✓
 - Der Titel des Bildes, die Maße und das verwendete Material sollten angezeigt werden. ✓
 - <del>Links für Vor, Zurück und Schließen</del>
+- URLs für jedes einzelne Bild

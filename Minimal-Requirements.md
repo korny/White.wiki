@@ -25,7 +25,7 @@
 - Pfadname ✓
 - enthält Bilder ✓
 - optional Text (für CV), einfaches Markup ✓
-- setzt einen Zoomfaktor für die Bilder
+- Zoomfaktor für die Bilder ✓
 - hinzufügen
 - verschieben (auch zwischen Sections?)
 - Titel ändern
@@ -41,12 +41,12 @@
 - alles optional ✓
 - hochladen ✓
 - umordnen ✓
-- Titel ändern
-- Maße ändern
-- Material ändern
-- löschen
-- ändern (neu hochladen), vielleicht durch ziehen auf ein geöffnetes Bild?
 - (verschieben zwischen Pages? => später)
+- Titel ändern
+- Untertitel (Material) ändern
+- Maße ändern
+- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild?
+- löschen
 
 ## Übersicht
 

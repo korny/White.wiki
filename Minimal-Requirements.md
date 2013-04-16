@@ -1,7 +1,7 @@
 ## System
 
 - Login via Passwort
-- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?)
+- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?) => später
 
 ## Navigation ✓
 
@@ -9,15 +9,15 @@
 - Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page ✓
 - Eine Seitenleiste listet alle Pages, gruppiert nach Section. ✓
 
-## Sections
+## Sections ✓
 
 - Name (optional) ✓
 - Pfadname ✓
-- hinzufügen
-- verschieben
-- Name ändern
-- Pfadname ändern (auch wenn der Name fehlt)
-- löschen (wenn leer)
+- hinzufügen => später
+- verschieben => später
+- Name ändern => später
+- Pfadname ändern (auch wenn der Name fehlt) => später
+- löschen (wenn leer) => später
 
 ## Pages
 
@@ -26,12 +26,12 @@
 - enthält Bilder ✓
 - optional Text (für CV), einfaches Markup ✓
 - Zoomfaktor für die Bilder ✓
-- hinzufügen
-- verschieben (auch zwischen Sections?)
-- Titel ändern
-- Pfadname ändern
+- hinzufügen => später
+- verschieben (auch zwischen Sections?) => später
+- Titel ändern => später
+- Pfadname ändern => später
 - Zoomfaktor ändern
-- löschen
+- löschen => später
 
 ## Bilder
 
@@ -41,21 +41,21 @@
 - alles optional ✓
 - hochladen ✓
 - umordnen ✓
-- (verschieben zwischen Pages? => später)
+- verschieben zwischen Pages => später
 - Titel ändern
 - Untertitel (Material) ändern
 - Maße ändern
-- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild?
+- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild? => später
 - löschen
 
-## Übersicht
+## Übersicht ✓
 
 - Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren. ✓
 - Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein. ✓
 
-## Einzelansicht
+## Einzelansicht ✓
 
 - Bei Klick auf das Bild soll eine große Ansicht davon erscheinen. ✓
 - Der Titel des Bildes, die Maße und das verwendete Material sollten angezeigt werden. ✓
 - <del>Links für Vor, Zurück und Schließen</del>
-- URLs für jedes einzelne Bild
+- URLs für jedes einzelne Bild => später

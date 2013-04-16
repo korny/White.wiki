@@ -1,6 +1,6 @@
-## System
+## System ✓
 
-- Login via Passwort
+- Login via Passwort ✓
 - Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?) => später
 
 ## Navigation ✓

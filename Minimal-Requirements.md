@@ -46,7 +46,7 @@
 - Untertitel (Material) ändern
 - Maße ändern
 - ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild? => später
-- löschen
+- löschen ✓
 
 ## Übersicht ✓
 
@@ -60,7 +60,7 @@
 - <del>Links für Vor, Zurück und Schließen</del>
 - URLs für jedes einzelne Bild => später
 
-## Mobile
+## Mobile ✓
 
-- Responsive Layout
-- optimierte Einzelansicht
+- Responsive Layout ✓
+- <del>optimierte Einzelansicht</del>

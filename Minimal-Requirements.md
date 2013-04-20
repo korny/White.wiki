@@ -59,3 +59,8 @@
 - Der Titel des Bildes, die Maße und das verwendete Material sollten angezeigt werden. ✓
 - <del>Links für Vor, Zurück und Schließen</del>
 - URLs für jedes einzelne Bild => später
+
+## Mobile
+
+- Responsive Layout
+- optimierte Einzelansicht

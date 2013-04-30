@@ -25,12 +25,12 @@
 - Pfadname ✓
 - enthält Bilder ✓
 - optional Text (für CV), einfaches Markup ✓
-- Zoomfaktor für die Bilder ✓
+- Zoomfaktor für die Bilder ändern ✓
+- Text ändern
 - hinzufügen => später
 - verschieben (auch zwischen Sections?) => später
 - Titel ändern => später
 - Pfadname ändern => später
-- Zoomfaktor ändern
 - löschen => später
 
 ## Bilder

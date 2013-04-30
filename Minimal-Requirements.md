@@ -33,7 +33,7 @@
 - Pfadname ändern => später
 - löschen => später
 
-## Bilder
+## Bilder ✓
 
 - Titel ✓
 - Untertitel (Material) ✓
@@ -41,12 +41,12 @@
 - alles optional ✓
 - hochladen ✓
 - umordnen ✓
-- verschieben zwischen Pages => später
-- Titel ändern
-- Untertitel (Material) ändern
-- Maße ändern
-- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild? => später
 - löschen ✓
+- Titel ändern ✓
+- Maße ändern ✓
+- Untertitel (Material) ändern ✓
+- verschieben zwischen Pages => später
+- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild? => später
 
 ## Übersicht ✓
 

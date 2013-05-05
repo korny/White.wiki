@@ -2,7 +2,6 @@
 
 - SEO
 - bilingual (English/German)
-- responsive design
 
 # How?
 

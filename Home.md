@@ -1,2 +1,3 @@
-- [Minimal Requirements](wiki/Minimal-Requirements)
+- [Version 1](wiki/Version-1)
+- [Version 2](wiki/Version-2)
 - [Ideas](wiki/Ideas)

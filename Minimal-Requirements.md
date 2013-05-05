@@ -19,14 +19,14 @@
 - Pfadname ändern (auch wenn der Name fehlt) => später
 - löschen (wenn leer) => später
 
-## Pages
+## Pages ✓
 
 - Titel (meist: Jahr) ✓
 - Pfadname ✓
 - enthält Bilder ✓
 - optional Text (für CV), einfaches Markup ✓
 - Zoomfaktor für die Bilder ändern ✓
-- Text ändern
+- Text ändern ✓
 - hinzufügen => später
 - verschieben (auch zwischen Sections?) => später
 - Titel ändern => später

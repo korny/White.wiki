@@ -1,66 +1,45 @@
-## System ✓
+## System
 
-- Login via Passwort ✓
-- Besucherstatistiken (mit [Impressionist](https://github.com/charlotte-ruby/impressionist)?) => später
+- Login via password
 
-## Navigation ✓
+## Navigation
 
-- Die Homepage besteht aus Galerien mit Bildern und einzelnen Textseiten. ✓
-- Die Seiten sind in einer zweistufigen Hierarchie geordnet: Section/Page ✓
-- Eine Seitenleiste listet alle Pages, gruppiert nach Section. ✓
+- The homepage consist of galeries with images and some text pages.
+- The pages are organized in a two-level hierarchy: Sections and Pages.
+- A sidebar lists all Pages grouped by Section.
 
-## Sections ✓
+## Sections
 
-- Name (optional) ✓
-- Pfadname ✓
-- hinzufügen => später
-- verschieben => später
-- Name ändern => später
-- Pfadname ändern (auch wenn der Name fehlt) => später
-- löschen (wenn leer) => später
+- name (optional)
+- path
+- can only be changed in database right now
 
-## Pages ✓
+## Pages
 
-- Titel (meist: Jahr) ✓
-- Pfadname ✓
-- enthält Bilder ✓
-- optional Text (für CV), einfaches Markup ✓
-- Zoomfaktor für die Bilder ändern ✓
-- Text ändern ✓
-- hinzufügen => später
-- verschieben (auch zwischen Sections?) => später
-- Titel ändern => später
-- Pfadname ändern => später
-- löschen => später
+- title (mostly: year)
+- path
+- has pictures
+- text (optional, eg. for CV), format with Markdown
+- zoom factor for images
 
-## Bilder ✓
+## Images
 
-- Titel ✓
-- Untertitel (Material) ✓
-- Maße (sind eigentlich auch immer die Maße des fotografierten Objekts) ✓
-- alles optional ✓
-- hochladen ✓
-- umordnen ✓
-- löschen ✓
-- Titel ändern ✓
-- Maße ändern ✓
-- Untertitel (Material) ändern ✓
-- verschieben zwischen Pages => später
-- ändern (neu hochladen), vielleicht durch Ziehen auf ein geöffnetes Bild? => später
+- title (optional)
+- caption (for materials etc., optional)
+- height and width (optional)
+- upload by drag & drop
+- reorder
+- delete
 
-## Übersicht ✓
+## Overview
 
-- Die Größe der Thumbnails soll sich an den Maßen des Bildes orientieren. ✓
-- Der "Zoomfaktor" für die Berechung dieser Größen muss pro Page einstellbar sein. ✓
+- The sizes of the image thumbnails are based on the given height and width
+- The zoom factor (how many pixels per meter) can be set for the page.
 
-## Einzelansicht ✓
+## Single Image
 
-- Bei Klick auf das Bild soll eine große Ansicht davon erscheinen. ✓
-- Der Titel des Bildes, die Maße und das verwendete Material sollten angezeigt werden. ✓
-- <del>Links für Vor, Zurück und Schließen</del>
-- URLs für jedes einzelne Bild => später
+- Show Fancybox on click.
 
-## Mobile ✓
+## Mobile
 
-- Responsive Layout ✓
-- <del>optimierte Einzelansicht</del>
+- Responsive Layout

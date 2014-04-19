@@ -5,10 +5,10 @@
 ## Sections
 
 - add
-- move
 - change name
-- change path (even when name is empty)
 - delete (when empty)
+- reorder
+- change path (even when name is empty)
 
 ## Pages
 
@@ -16,13 +16,13 @@
 - change title ✓
 - delete (when empty) ✓
 - reorder inside of a section
-- move to another section
+- move to another section (later?)
 - ~~change path~~ (changes with title)
 
-## Images
+## Images (later?)
 
-- move between pages
-- change (reupload) by dragging on top of existing image?
+- move between pages (later?)
+- change (reupload) by dragging on top of existing image? (later?)
 
 ## Fancybox
 

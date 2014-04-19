@@ -12,11 +12,12 @@
 
 ## Pages
 
-- add
-- move, also between sections
-- change title
-- change path
-- delete
+- add ✓
+- change title ✓
+- delete (when empty) ✓
+- reorder inside of a section
+- move to another section
+- ~~change path~~ (changes with title)
 
 ## Images
 

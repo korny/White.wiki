@@ -1,6 +1,6 @@
 ## System
 
-- ~Statistics (with [Impressionist](https://github.com/charlotte-ruby/impressionist)?)~ No, use GA or Piwik.
+- ~~Statistics (with [Impressionist](https://github.com/charlotte-ruby/impressionist)?)~~ No, use GA or Piwik.
 
 ## Sections
 

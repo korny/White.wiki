@@ -18,6 +18,11 @@
 - reorder inside of a section ✓
 - ~~change path~~ (changes with title)
 
+## Images
+
+- speedup zoom change (multiple threads?)
+- show progress bar / spinner
+
 ## Fancybox
 
 - URL to link to a single picture

@@ -1,4 +1,4 @@
 - [Version 1](wiki/Version-1) (complete)
-- [Version 2](wiki/Version-2)
+- [Version 2](wiki/Version-2) (in progress)
 - [Version 3](wiki/Version-3)
 - [Ideas](wiki/Ideas)

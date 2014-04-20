@@ -5,10 +5,10 @@
 ## Sections
 
 - add
-- change name
+- change title (even when title is empty)
 - delete (when empty)
 - reorder ✓
-- change path (even when name is empty)
+- change path (even when title is empty)
 
 ## Pages ✓
 

@@ -7,22 +7,22 @@
 - add
 - change name
 - delete (when empty)
-- reorder
+- reorder ✓
 - change path (even when name is empty)
 
-## Pages
+## Pages ✓
 
 - add ✓
 - change title ✓
 - delete (when empty) ✓
-- reorder inside of a section
-- move to another section (later?)
+- reorder inside of a section ✓
+- move to another section (later)
 - ~~change path~~ (changes with title)
 
 ## Images (later?)
 
-- move between pages (later?)
-- change (reupload) by dragging on top of existing image? (later?)
+- move between pages (later)
+- change/reupload by dragging on top of existing image (later?)
 
 ## Fancybox
 

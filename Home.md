@@ -3,3 +3,4 @@
 - [Version 3](wiki/Version-3)
 - [Ideas](wiki/Ideas)
 - [How?](wiki/how)
+- [Conni](wiki/Conni)

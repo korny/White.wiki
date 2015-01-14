@@ -1,6 +1,7 @@
 ## System ✓
 
 - ~~Statistics (with [Impressionist](https://github.com/charlotte-ruby/impressionist)?)~~ No, use GA or Piwik. ✓
+- better `white:setup` task
 
 ## Sections ✓
 
